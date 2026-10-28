@@ -1,6 +1,6 @@
 package com.example.petshop;
 
-public class Banho implements servico {
+public class Banho implements Servico {
 
     @Override
     public void executar(String nomeDoPet) {

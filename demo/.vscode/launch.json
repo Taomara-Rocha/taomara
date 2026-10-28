@@ -3,6 +3,13 @@
   "configurations": [
     {
       "type": "java",
+      "name": "Petshop",
+      "request": "launch",
+      "mainClass": "com.example.petshop.Petshop",
+      "projectName": "demo"
+    },
+    {
+      "type": "java",
       "name": "MainEstoque",
       "request": "launch",
       "mainClass": "com.example.aula24.MainEstoque",
