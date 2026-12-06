@@ -3,6 +3,48 @@
   "configurations": [
     {
       "type": "java",
+      "name": "Main",
+      "request": "launch",
+      "mainClass": "com.example.desafioFinalRev2.Main",
+      "projectName": "demo"
+    },
+    {
+      "type": "java",
+      "name": "Exercicio8",
+      "request": "launch",
+      "mainClass": "com.example.revisao2.Exercicio8",
+      "projectName": "demo"
+    },
+    {
+      "type": "java",
+      "name": "MainAcao",
+      "request": "launch",
+      "mainClass": "com.example.aula25.MainAcao",
+      "projectName": "demo"
+    },
+    {
+      "type": "java",
+      "name": "MainCalculo",
+      "request": "launch",
+      "mainClass": "com.example.aula25.MainCalculo",
+      "projectName": "demo"
+    },
+    {
+      "type": "java",
+      "name": "MainImpressora",
+      "request": "launch",
+      "mainClass": "com.example.aula25.MainImpressora",
+      "projectName": "demo"
+    },
+    {
+      "type": "java",
+      "name": "Main",
+      "request": "launch",
+      "mainClass": "com.example.aula25.Main",
+      "projectName": "demo"
+    },
+    {
+      "type": "java",
       "name": "Petshop",
       "request": "launch",
       "mainClass": "com.example.petshop.Petshop",
