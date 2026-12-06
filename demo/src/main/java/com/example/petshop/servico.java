@@ -1,7 +1,8 @@
 package com.example.petshop;
 
-public interface servico {
+public interface Servico{
 
     void executar(String nomeDoPet);
+
     }
 

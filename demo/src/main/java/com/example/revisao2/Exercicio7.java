@@ -4,13 +4,6 @@ import java.util.Scanner;
 
 public class Exercicio7 {
 
-    /*
-Com {8, 5, 10, 4, 7}, conte quantas notas são maiores ou iguais a 7.
-
-🔥 Mini-desafio — Crie um array com 5 nomes. Peça um nome pra pessoa e diga em qual posição ele está. Se não estiver na lista, avise.
-
-💡 Crie uma variável valendo -1 antes do laço — ela significa "ainda não encontrei". Se achar, guarde a posição nela. Depois do laço, se ela ainda valer -1, é porque não estava na lista.
- */
 
     public static void main(String[] args) {
         
