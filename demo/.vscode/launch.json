@@ -3,6 +3,20 @@
   "configurations": [
     {
       "type": "java",
+      "name": "Main",
+      "request": "launch",
+      "mainClass": "com.example.atividadeLambda2.Main",
+      "projectName": "demo"
+    },
+    {
+      "type": "java",
+      "name": "Main",
+      "request": "launch",
+      "mainClass": "com.example.atividadeLambda.Main",
+      "projectName": "demo"
+    },
+    {
+      "type": "java",
       "name": "Professora",
       "request": "launch",
       "mainClass": "com.example.atividadePolimorfismo.Professora",
