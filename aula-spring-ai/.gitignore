@@ -1,0 +1,7 @@
+# Compilação e IDE
+target/
+.idea/
+*.iml
+
+# Chaves e segredos: nunca sobem
+.env
